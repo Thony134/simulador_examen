@@ -929,7 +929,7 @@
   "materia": "Español",
   "tema": "Sintaxis",
   "subtema": "Complemento circunstancial de modo",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En «La enfermera aplicó la vacuna con delicadeza», el grupo «con delicadeza» es complemento circunstancial de:",
   "opciones": [
    "Lugar",
@@ -972,7 +972,7 @@
   "tema": "Funciones de la lengua",
   "subtema": "Referencial argumentativa",
   "dificultad": "media",
-  "enunciado": "Lee el enunciado inventado: «Los datos del censo muestran que la población creció; por tanto, conviene ampliar los servicios de salud». ¿Qué función predomina?",
+  "enunciado": "Lee el siguiente enunciado: «Los datos del censo muestran que la población creció; por tanto, conviene ampliar los servicios de salud». ¿Qué función predomina?",
   "opciones": [
    "Apelativa",
    "Fática",
@@ -1290,9 +1290,9 @@
   "enunciado": "Parafrasea correctamente: «Eres dueña de tus decisiones y las compartes con generosidad».",
   "opciones": [
    "Decides por ti misma y, además, eres generosa al compartir.",
-   "Eres generosa, pero no decides nada.",
-   "Eres más sabia que los demás.",
-   "Tus decisiones no le importan a nadie."
+   "Tomas decisiones solo cuando otras personas te piden que las compartas.",
+   "Compartes tus bienes con generosidad, aunque prefieres que otros decidan por ti.",
+   "Actúas con autonomía, pero reservas tus decisiones únicamente para ti."
   ],
   "respuesta": 0,
   "explicacion": "Conserva las dos ideas del enunciado: autonomía para decidir y generosidad.",
@@ -2282,7 +2282,7 @@
    "adjetivo"
   ],
   "respuesta": 1,
-  "explicacion": "«Viajábamos» es el verbo principal y núcleo del predicado; se eliminó la opción ambigua «predicado» de la fuente.",
+  "explicacion": "«Viajábamos» es el verbo principal y núcleo del predicado.",
   "tiempo_estimado_segundos": 45,
   "recurso_visual": null,
   "tipo_visual": null,
@@ -2597,7 +2597,7 @@
    "definitivo"
   ],
   "respuesta": 3,
-  "explicacion": "Interino es provisional o temporal; su opuesto es definitivo o permanente. La marca manuscrita «temporal» es un sinónimo, no un antónimo.",
+  "explicacion": "Interino es provisional o temporal; su opuesto es definitivo o permanente.",
   "tiempo_estimado_segundos": 45,
   "recurso_visual": null,
   "tipo_visual": null,
@@ -3660,7 +3660,7 @@
   "tema": "Realismo",
   "subtema": "Flaubert",
   "dificultad": "facil",
-  "enunciado": "Gustave Flaubert, autor de Madame Bovary, es una figura central de qué corriente del siglo XIX?",
+  "enunciado": "Gustave Flaubert, autor de Madame Bovary, ¿es una figura central de qué corriente del siglo XIX?",
   "opciones": [
    "Modernismo",
    "Romanticismo",
@@ -4205,7 +4205,7 @@
   "materia": "Literatura",
   "tema": "Estructura narrativa",
   "subtema": "Clímax",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En un relato, la tensión llega a su punto más alto cuando la protagonista decide abrir la puerta prohibida; justo después se resuelven las consecuencias. ¿Cómo se llama ese momento de máxima tensión previo al desenlace?",
   "opciones": [
    "Clímax",
@@ -4269,7 +4269,7 @@
   "tema": "Estructura narrativa",
   "subtema": "Microrrelato",
   "dificultad": "media",
-  "enunciado": "Lee este microrrelato original: «Al amanecer, Tomás encontró su nombre borrado del padrón del pueblo. Al mediodía nadie lo reconocía. Al anochecer, firmó el padrón con otro nombre y todos lo saludaron como alcalde». ¿Qué secuencia estructural sigue?",
+  "enunciado": "Lee este microrrelato: «Al amanecer, Tomás encontró su nombre borrado del padrón del pueblo. Al mediodía nadie lo reconocía. Al anochecer, firmó el padrón con otro nombre y todos lo saludaron como alcalde». ¿Qué secuencia estructural sigue?",
   "opciones": [
    "Tesis, argumentos y conclusión",
    "Prólogo, índice y bibliografía",
@@ -7166,7 +7166,7 @@
   "materia": "Historia Universal",
   "tema": "Imperialismo",
   "subtema": "Colonización francesa en África",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Un territorio del norte de África fue conquistado por Francia en el siglo XIX, poblado por colonos europeos y considerado jurídicamente parte de la metrópoli hasta su independencia en 1962. ¿De cuál se trata?",
   "opciones": [
    "Sudáfrica",
@@ -7691,7 +7691,7 @@
   "materia": "Historia Universal",
   "tema": "Revolución industrial",
   "subtema": "Segunda Revolución industrial",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Motores de combustión interna, alumbrado urbano y redes de distribución transformaron el transporte y las ciudades a fines del siglo XIX. Las fuentes de energía asociadas a esa etapa fueron principalmente:",
   "opciones": [
    "La fuerza animal y el viento",
@@ -8720,7 +8720,7 @@
   "materia": "Historia de México",
   "tema": "Independencia",
   "subtema": "Sentimientos de la Nación",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En 1813 se presentó en Chilpancingo un documento que proponía soberanía popular, división de poderes y abolición de la esclavitud y las castas. ¿Quién lo escribió?",
   "opciones": [
    "Miguel Hidalgo",
@@ -10022,7 +10022,7 @@
   "materia": "Historia de México",
   "tema": "Revolución mexicana",
   "subtema": "Maderismo",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En 1908 circuló un libro que analizaba la larga permanencia de Díaz en el poder y proponía abrir el sistema político; su autor se convirtió luego en candidato opositor. ¿Quién lo escribió?",
   "opciones": [
    "Francisco I. Madero",
@@ -10862,7 +10862,7 @@
   "materia": "Matemáticas",
   "tema": "Geometría",
   "subtema": "Perímetro con expresiones algebraicas",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "¿Cuál es el perímetro del rectángulo de la figura, cuyos lados miden 3x y 3x − 2y?",
   "opciones": [
    "6x − 2y",
@@ -11660,7 +11660,7 @@
   "materia": "Matemáticas",
   "tema": "Geometría analítica",
   "subtema": "Distancia entre dos puntos",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Determina la distancia entre los puntos (2, 3) y (−2, 0).",
   "opciones": [
    "7",
@@ -11744,7 +11744,7 @@
   "materia": "Matemáticas",
   "tema": "Ecuaciones lineales",
   "subtema": "Problema de precios",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Un paquete con tres jugos y una torta cuesta $210. La torta cuesta $30 más que el doble de un jugo. ¿Cuánto cuesta un jugo?",
   "opciones": [
    "$30",
@@ -11849,7 +11849,7 @@
   "materia": "Matemáticas",
   "tema": "Sistemas de ecuaciones",
   "subtema": "Planteamiento de un sistema",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Dos tanques guardan juntos 720 litros. Si x es lo que guarda el primer tanque y y lo que guarda el segundo, y el primero guarda 120 litros más que el segundo, ¿qué sistema representa la situación?",
   "opciones": [
    "x + y = 720;  x = y + 120",
@@ -11933,7 +11933,7 @@
   "materia": "Matemáticas",
   "tema": "Geometría analítica",
   "subtema": "Pendiente entre dos puntos",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Calcula la pendiente de la recta que pasa por (−2, 5) y (4, −7).",
   "opciones": [
    "m = 2",
@@ -12080,7 +12080,7 @@
   "materia": "Matemáticas",
   "tema": "Sistemas de ecuaciones",
   "subtema": "Sistema lineal",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Resuelve el sistema: x − 2y = −1;  2x − y = 4.",
   "opciones": [
    "x = 2, y = 3",
@@ -12143,7 +12143,7 @@
   "materia": "Matemáticas",
   "tema": "Geometría analítica",
   "subtema": "Recta punto-pendiente",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Ecuación de la recta con pendiente m = −2 que pasa por el punto (−3, 4), en forma punto-pendiente:",
   "opciones": [
    "y + 4 = −2(x − 3)",
@@ -12311,7 +12311,7 @@
   "materia": "Matemáticas",
   "tema": "Cónicas",
   "subtema": "Vértice de una parábola",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "¿Cuáles son las coordenadas del vértice de la parábola (y − 4)² = −12(x + 1)?",
   "opciones": [
    "V(1, 4)",
@@ -13844,7 +13844,7 @@
   "materia": "Biología",
   "tema": "Ecología",
   "subtema": "Factores bióticos y abióticos",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En un bosque se registran: I. factores abióticos y II. factores bióticos. ¿Qué lista los clasifica correctamente?",
   "opciones": [
    "I: venado y líquenes; II: luz y agua",
@@ -13928,7 +13928,7 @@
   "materia": "Biología",
   "tema": "Biomoléculas",
   "subtema": "Enlace peptídico",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Al formarse una proteína, el grupo amino de un aminoácido se une al grupo carboxilo del siguiente liberando agua. ¿Qué enlace se forma?",
   "opciones": [
    "Iónico",
@@ -14285,7 +14285,7 @@
   "materia": "Biología",
   "tema": "Evolución",
   "subtema": "Variación genética",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "¿Qué dos procesos generan la variación heredable sobre la que actúa la selección natural en una población?",
   "opciones": [
    "Esporulación y bipartición",
@@ -14348,7 +14348,7 @@
   "materia": "Biología",
   "tema": "Evolución",
   "subtema": "Selección natural",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En un ambiente con depredadores, los individuos con rasgos heredables que les ayudan a sobrevivir dejan más descendencia y esos rasgos se vuelven más comunes. Darwin y Wallace llamaron a este mecanismo:",
   "opciones": [
    "Uso y desuso",
@@ -15255,7 +15255,7 @@
   "enunciado": "Al partirse una glucosa de seis carbonos en el citoplasma se obtienen dos moléculas de tres carbonos llamadas…",
   "opciones": [
    "oxaloacetato",
-   "lactato en todos los casos",
+   "lactato",
    "ATP",
    "piruvato"
   ],
@@ -17141,7 +17141,7 @@
   "materia": "Física",
   "tema": "Electricidad",
   "subtema": "Potencia eléctrica",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Una freidora de aire de 1500 W se conecta a una línea de 120 V. ¿Qué corriente consume?",
   "opciones": [
    "125 A",
@@ -17498,7 +17498,7 @@
   "materia": "Física",
   "tema": "Termodinámica",
   "subtema": "Escalas de temperatura",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Un termómetro marca 25 °C. ¿Cuánto es en grados Fahrenheit?",
   "opciones": [
    "57 °F",
@@ -18296,7 +18296,7 @@
   "materia": "Física",
   "tema": "Energía",
   "subtema": "Energía potencial gravitatoria",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Dos niños de la misma masa se columpian y en cierto instante están a la misma altura sobre el piso, en lados opuestos, como en la figura. ¿Cómo son sus energías potenciales gravitatorias Ep_A y Ep_B respecto al piso?",
   "opciones": [
    "Ep_A = Ep_B, y ambas son distintas de cero",
@@ -18779,7 +18779,7 @@
   "materia": "Física",
   "tema": "Electricidad",
   "subtema": "Ley de Ohm, circuito simple",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En el circuito simple de la figura, una fuente de 96 V alimenta una resistencia de 24 Ω. ¿Qué corriente circula?",
   "opciones": [
    "4 A",
@@ -18884,7 +18884,7 @@
   "materia": "Física",
   "tema": "Estática",
   "subtema": "Equilibrio traslacional",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Un florero está en reposo sobre una mesa: su peso F₁ actúa hacia abajo y la mesa ejerce una fuerza normal F₂ hacia arriba. ¿Qué relación cumplen F₁ y F₂?",
   "opciones": [
    "F₁ + F₂ = 0 como vectores (magnitudes iguales, sentidos opuestos)",
@@ -22013,7 +22013,7 @@
   "materia": "Química",
   "tema": "Estructura de la materia",
   "subtema": "Conteo de átomos en una fórmula",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En la fórmula Ca(OH)₂, ¿cuántos átomos hay en total en una unidad fórmula y cuántos elementos distintos la forman?",
   "opciones": [
    "4 átomos y 3 elementos",
@@ -22118,7 +22118,7 @@
   "materia": "Química",
   "tema": "Disoluciones",
   "subtema": "Disolución saturada",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "A una temperatura dada, una disolución ya no puede disolver más soluto y queda sólido en equilibrio con el líquido. ¿Cómo se llama?",
   "opciones": [
    "Diluida",
@@ -22622,7 +22622,7 @@
   "materia": "Química",
   "tema": "Reacciones químicas",
   "subtema": "Combustión",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En la combustión del etanol, C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O, el combustible y el comburente son, respectivamente:",
   "opciones": [
    "H₂O y CO₂",
@@ -22937,7 +22937,7 @@
   "materia": "Química",
   "tema": "Termoquímica",
   "subtema": "Reacción endotérmica",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "Una reacción endotérmica absorbe calor del entorno, por lo que la temperatura del sistema tiende a:",
   "opciones": [
    "Aumentar",
@@ -25046,7 +25046,7 @@
    "Veracruz"
   ],
   "respuesta": 3,
-  "explicacion": "Veracruz es uno de los principales puertos comerciales del golfo; Acapulco y Cancún destacan más por turismo. La pregunta original mezclaba turismo y comercio y se reformuló.",
+  "explicacion": "Veracruz es uno de los principales puertos comerciales del golfo; Acapulco y Cancún destacan más por turismo. se reformuló.",
   "tiempo_estimado_segundos": 60,
   "recurso_visual": null,
   "tipo_visual": null,
@@ -26822,7 +26822,7 @@
   "materia": "Geografía",
   "tema": "Geografía regional",
   "subtema": "Países de Centroamérica",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En el mapa esquemático de América Central, el punto numerado 1 señala un territorio. ¿Cuál es?",
   "opciones": [
    "Nicaragua",
@@ -29179,11 +29179,11 @@
   "opciones": [
    "Mesósfera",
    "Tropósfera",
-   "Estrósfera",
+   "Estratósfera",
    "Exósfera"
   ],
   "respuesta": 0,
-  "explicacion": "En la mesósfera la fricción con el aire incinera los meteoroides. El inciso g de la fuente quedó cortado al final de la hoja; se reconstruyó solo el concepto estándar de la mesósfera, sin copiar el texto truncado.",
+  "explicacion": "En la mesósfera la fricción con el aire incinera los meteoroides.",
   "tiempo_estimado_segundos": 60,
   "recurso_visual": null,
   "tipo_visual": null,
@@ -29615,7 +29615,7 @@
   "materia": "Español",
   "tema": "Vicios del lenguaje",
   "subtema": "Cacofonía",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En la frase «Paco compró poco coco para colocarlo en la copa», el defecto de estilo que se produce principalmente por la repetición cercana de sonidos semejantes es:",
   "opciones": [
    "Pleonasmo",
@@ -29699,7 +29699,7 @@
   "materia": "Literatura",
   "tema": "Figuras retóricas",
   "subtema": "Anáfora",
-  "dificultad": "facil",
+  "dificultad": "media",
   "enunciado": "En los versos «Cantará el río al amanecer, / cantará el viento entre los pinos, / cantará la tierra su canción», ¿qué figura retórica se presenta con la repetición de «cantará» al inicio de cada verso?",
   "opciones": [
    "Metáfora",
@@ -29801,7 +29801,7 @@
  {
   "id": "IPN-030",
   "institucion": "IPN",
-  "materia": "Historia",
+  "materia": "Historia Universal",
   "tema": "Corrientes historiográficas",
   "subtema": "Historicismo",
   "dificultad": "media",
@@ -29822,7 +29822,7 @@
  {
   "id": "IPN-031",
   "institucion": "IPN",
-  "materia": "Historia",
+  "materia": "Historia Universal",
   "tema": "Corrientes historiográficas",
   "subtema": "Marxismo y lucha de clases",
   "dificultad": "facil",
