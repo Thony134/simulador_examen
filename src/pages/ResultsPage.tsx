@@ -12,6 +12,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { VisualViewer } from '../components/VisualViewer';
+import { ReportQuestionButton } from '../components/ReportQuestionButton';
 import { BRAND_CONFIG } from '../config/brand';
 import {
   ERROR_TYPE_LABELS,
@@ -469,6 +470,7 @@ export function ResultsPage({
                     </span>
                   )}
                 </div>
+                <ReportQuestionButton questionId={ev.questionId} />
               </article>
             ))
           )}

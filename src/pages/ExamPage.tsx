@@ -17,6 +17,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { QuestionMap } from '../components/QuestionMap';
+import { ReportQuestionButton } from '../components/ReportQuestionButton';
 import { VisualViewer } from '../components/VisualViewer';
 import { formatDuration } from '../services/analyticsEngine';
 import { getQuarterCheckpoint, syncStrictClock } from '../services/examEngine';
@@ -29,6 +30,7 @@ interface ExamPageProps {
   session: ActiveSession;
   bankById: Map<string, Question>;
   onUpdateSession: (session: ActiveSession) => void;
+  onQuestionViewed?: (questionId: string) => void;
   onFinishSession: (finalSession: ActiveSession) => void;
   onExitToHome: () => void;
 }
@@ -37,6 +39,7 @@ export function ExamPage({
   session,
   bankById,
   onUpdateSession,
+  onQuestionViewed,
   onFinishSession,
   onExitToHome,
 }: ExamPageProps) {
@@ -62,6 +65,12 @@ export function ExamPage({
     }
     return null;
   }, [session.sections, session.currentIndex]);
+
+  // Registrar la pregunta como vista solo cuando se abre en pantalla.
+  useEffect(() => {
+    if (currentQuestion) onQuestionViewed?.(currentQuestion.id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentQuestion?.id]);
 
   const checkpoint = useMemo(
     () => getQuarterCheckpoint(session.currentIndex, session.items.length),
@@ -677,6 +686,10 @@ export function ExamPage({
               <Flag size={15} />
               <span>{currentResp?.flagged ? 'Quitar marca de duda' : 'Marcar duda'}</span>
             </button>
+
+            {currentQuestion && (
+              <ReportQuestionButton questionId={currentQuestion.id} />
+            )}
 
             {currentResp && currentResp.selectedOriginalIndex !== null && (
               <button
