@@ -171,16 +171,20 @@ export default function App() {
       setActiveSession(session);
       void storage.saveActiveSession(session);
 
-      // Actualiza historial local de exposición para rotación anti-memorización (Revancha repite a propósito)
-      if (config.mode !== 'revancha') {
-        const ids = session.items.map((i) => i.questionId);
-        void storage.recordQuestionExposure(ids, session.startedAt).then(setExposureMap);
-      }
+      // La exposición para rotación se registra al abrir cada pregunta, no al asignar el examen.
 
       setScreen({ view: 'exam' });
       window.scrollTo({ top: 0 });
     },
     [bank, activeSession, exposureMap],
+  );
+
+  const handleQuestionViewed = useCallback(
+    (questionId: string) => {
+      if (activeSession?.config.mode === 'revancha') return;
+      void storage.recordQuestionExposure([questionId]).then(setExposureMap);
+    },
+    [activeSession],
   );
 
   const handleUpdateSession = useCallback((updated: ActiveSession) => {
@@ -399,6 +403,7 @@ export default function App() {
           session={activeSession}
           bankById={bank.byId}
           onUpdateSession={handleUpdateSession}
+          onQuestionViewed={handleQuestionViewed}
           onFinishSession={(finalSession) => void handleFinishSession(finalSession)}
           onExitToHome={() => setScreen({ view: 'home' })}
         />

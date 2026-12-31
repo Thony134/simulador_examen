@@ -2204,3 +2204,18 @@ p {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Reportar pregunta */
+.report-saved { font-size: 0.85rem; color: var(--muted, #4a6076); }
+.report-dialog-backdrop {
+  position: fixed; inset: 0; z-index: 60;
+  background: rgba(8, 20, 36, 0.55);
+  display: flex; align-items: center; justify-content: center; padding: 1rem;
+}
+.report-dialog {
+  background: var(--surface, #fff); color: var(--text, #10233b);
+  border-radius: 14px; padding: 1.25rem; max-width: 420px; width: 100%;
+  max-height: 90vh; overflow-y: auto;
+}
+.report-dialog__options { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+.report-dialog__options .btn { justify-content: flex-start; text-align: left; }
