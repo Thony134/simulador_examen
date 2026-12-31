@@ -2,7 +2,7 @@ import type { LoadedBank } from '../types/bank';
 import { validateBank } from './bankValidator';
 import { storage } from './storage';
 
-const BANK_URL = '/data/banco-global.json';
+const BANK_URL = `${import.meta.env.BASE_URL}data/banco-global.json`;
 
 let memoryBank: LoadedBank | null = null;
 
@@ -10,7 +10,7 @@ export function getVisualUrl(filename: string | null | undefined): string | null
   if (!filename) return null;
   const clean = filename.trim();
   if (!clean) return null;
-  return `/visuals/${encodeURIComponent(clean)}`;
+  return `${import.meta.env.BASE_URL}visuals/${encodeURIComponent(clean)}`;
 }
 
 export async function loadBank(forceRefresh = false): Promise<LoadedBank> {
