@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Mapa esquemático de Asia del sur, sureste y este">
+<title>Mapa esquemático de Asia del sur, sureste y este</title>
+<rect width="640" height="480" fill="#eef6fb"/>
+<text x="320" y="30" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17365d">Mapa esquemático de Asia del sur, sureste y este</text>
+<polygon points="62.6,222.1 77.8,259.3 112.1,273.3 129.7,281.6 148.8,281.6 171.6,305.8 172.8,310.9 184.6,352.3 189.9,361.2 201.0,336.5 215.1,313.7 230.4,297.9 241.8,295.6 246.8,299.3 255.5,317.0 267.0,324.9 270.8,335.1 275.8,356.0 277.7,372.8 289.5,392.3 291.4,387.2 280.0,370.9 279.6,336.0 295.2,358.4 302.1,350.5 310.8,329.1 302.1,302.1 314.3,304.9 329.5,294.2 344.8,282.6 359.3,268.6 362.0,254.7 355.9,237.9 361.6,224.9 376.4,222.1 389.4,220.7 393.2,202.1 401.6,197.4 417.3,184.9 435.6,166.3 439.0,147.7 428.7,138.4 492.4,161.6 516.0,119.8 573.6,96.5 573.6,77.9 428.7,64.0 314.3,54.7 199.9,59.3 123.6,77.9 66.4,82.6 47.3,91.9 47.3,143.0 62.6,166.3 74.0,180.2 85.4,194.2 62.6,222.1" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="387.1,247.2 394.4,241.2 412.7,237.9 421.1,236.0 430.2,227.7 434.4,212.8 434.0,187.7 428.7,191.9 427.9,217.4 417.3,224.9 402.0,233.7 394.0,241.2" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="352.4,313.3 359.3,314.2 360.8,324.4 358.5,333.7 360.0,336.0 367.7,352.3 376.8,364.9 376.1,353.3 369.6,347.7 359.7,334.7 354.3,322.1" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="258.2,372.8 272.3,388.6 289.9,416.5 298.3,430.5 329.5,433.7 331.1,437.9 296.4,430.9 276.1,403.5 266.6,387.2" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="258.2,372.8 272.3,388.6 289.9,416.5 298.3,430.5 291.4,430.9 274.2,405.8 262.8,382.6" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="394.4,403.5 413.4,408.1 432.5,412.8 451.6,430.0 466.8,443.0 458.4,441.2 432.5,436.5 413.4,433.7 398.2,417.0" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="198.7,353.3 207.1,358.8 206.0,370.9 199.5,371.4" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="291.4" cy="240.7" r="13" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><text x="291.4" y="245.7" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">1</text>
+<text x="320" y="466" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#555">Esquema simplificado, sin escala · Norte arriba</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" font-family="sans-serif">
+<rect x="90" y="55" width="240" height="120" fill="#eaf2fb" stroke="#1a365d" stroke-width="3"/>
+<text x="210" y="38" font-size="24" text-anchor="middle" fill="#1a365d">3x - 2y</text>
+<text x="210" y="208" font-size="24" text-anchor="middle" fill="#1a365d">3x - 2y</text>
+<text x="48" y="122" font-size="24" text-anchor="middle" fill="#1a365d">3x</text>
+<text x="372" y="122" font-size="24" text-anchor="middle" fill="#1a365d">3x</text>
+</svg>

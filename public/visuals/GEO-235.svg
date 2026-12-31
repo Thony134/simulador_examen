@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Mapa esquemático de África">
+<title>Mapa esquemático de África</title>
+<rect width="640" height="480" fill="#eef6fb"/>
+<text x="320" y="30" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17365d">Mapa esquemático de África</text>
+<polygon points="195.7,66.2 174.1,87.8 141.6,127.3 134.1,174.3 156.8,212.7 187.6,231.6 217.3,228.4 242.2,220.8 260.5,232.2 278.4,233.8 300.5,322.4 294.1,352.7 306.5,377.6 317.3,410.0 330.8,443.5 368.6,439.2 395.7,413.8 420.0,384.6 422.7,352.7 447.0,339.7 446.5,312.2 440.5,292.2 453.0,264.6 487.6,228.4 502.7,199.2 487.6,194.3 462.2,191.6 441.6,171.1 428.1,136.5 411.9,105.7 402.7,86.8 347.0,77.0 287.6,72.2 282.2,54.3 217.3,66.2" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="462.2,321.9 500.0,341.4 493.0,363.5 484.9,387.8 472.4,393.8 465.4,374.3 462.2,347.3" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="441.6" cy="206.8" r="13" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><text x="441.6" y="211.8" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">1</text>
+<text x="320" y="466" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#555">Esquema simplificado, sin escala · Norte arriba</text>
+</svg>

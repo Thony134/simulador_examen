@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="680" viewBox="0 0 680 680" font-family="sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<clipPath id="cA"><rect x="25" y="25" width="310" height="310"/></clipPath>
+<rect x="25" y="25" width="310" height="310" fill="none" stroke="#999"/>
+<text x="38" y="52" font-size="26" font-weight="bold">A</text>
+<line x1="50.0" y1="198.0" x2="50.0" y2="206.0" stroke="#333"/>
+<line x1="80.0" y1="198.0" x2="80.0" y2="206.0" stroke="#333"/>
+<text x="74.0" y="222.0" font-size="13">-2</text>
+<line x1="110.0" y1="198.0" x2="110.0" y2="206.0" stroke="#333"/>
+<line x1="140.0" y1="198.0" x2="140.0" y2="206.0" stroke="#333"/>
+<text x="134.0" y="222.0" font-size="13">0</text>
+<line x1="170.0" y1="198.0" x2="170.0" y2="206.0" stroke="#333"/>
+<line x1="200.0" y1="198.0" x2="200.0" y2="206.0" stroke="#333"/>
+<text x="194.0" y="222.0" font-size="13">2</text>
+<line x1="230.0" y1="198.0" x2="230.0" y2="206.0" stroke="#333"/>
+<line x1="260.0" y1="198.0" x2="260.0" y2="206.0" stroke="#333"/>
+<text x="254.0" y="222.0" font-size="13">4</text>
+<line x1="290.0" y1="198.0" x2="290.0" y2="206.0" stroke="#333"/>
+<line x1="320.0" y1="198.0" x2="320.0" y2="206.0" stroke="#333"/>
+<text x="314.0" y="222.0" font-size="13">6</text>
+<text x="118.0" y="314.0" font-size="13">-4</text>
+<text x="118.0" y="260.0" font-size="13">-2</text>
+<text x="118.0" y="206.0" font-size="13">0</text>
+<text x="118.0" y="152.0" font-size="13">2</text>
+<text x="118.0" y="98.0" font-size="13">4</text>
+<text x="118.0" y="44.0" font-size="13">6</text>
+<line x1="50.0" y1="202.0" x2="320.0" y2="202.0" stroke="#333" stroke-width="1.5"/>
+<line x1="140.0" y1="310.0" x2="140.0" y2="40.0" stroke="#333" stroke-width="1.5"/>
+<line clip-path="url(#cA)" x1="50.0" y1="256.0" x2="320.0" y2="13.0" stroke="#1a56db" stroke-width="2.5"/>
+<line clip-path="url(#cA)" x1="50.0" y1="364.0" x2="320.0" y2="121.0" stroke="#c81e1e" stroke-width="2.5"/>
+<clipPath id="cB"><rect x="345" y="25" width="310" height="310"/></clipPath>
+<rect x="345" y="25" width="310" height="310" fill="none" stroke="#999"/>
+<text x="358" y="52" font-size="26" font-weight="bold">B</text>
+<line x1="370.0" y1="198.0" x2="370.0" y2="206.0" stroke="#333"/>
+<line x1="400.0" y1="198.0" x2="400.0" y2="206.0" stroke="#333"/>
+<text x="394.0" y="222.0" font-size="13">-2</text>
+<line x1="430.0" y1="198.0" x2="430.0" y2="206.0" stroke="#333"/>
+<line x1="460.0" y1="198.0" x2="460.0" y2="206.0" stroke="#333"/>
+<text x="454.0" y="222.0" font-size="13">0</text>
+<line x1="490.0" y1="198.0" x2="490.0" y2="206.0" stroke="#333"/>
+<line x1="520.0" y1="198.0" x2="520.0" y2="206.0" stroke="#333"/>
+<text x="514.0" y="222.0" font-size="13">2</text>
+<line x1="550.0" y1="198.0" x2="550.0" y2="206.0" stroke="#333"/>
+<line x1="580.0" y1="198.0" x2="580.0" y2="206.0" stroke="#333"/>
+<text x="574.0" y="222.0" font-size="13">4</text>
+<line x1="610.0" y1="198.0" x2="610.0" y2="206.0" stroke="#333"/>
+<line x1="640.0" y1="198.0" x2="640.0" y2="206.0" stroke="#333"/>
+<text x="634.0" y="222.0" font-size="13">6</text>
+<text x="438.0" y="314.0" font-size="13">-4</text>
+<text x="438.0" y="260.0" font-size="13">-2</text>
+<text x="438.0" y="206.0" font-size="13">0</text>
+<text x="438.0" y="152.0" font-size="13">2</text>
+<text x="438.0" y="98.0" font-size="13">4</text>
+<text x="438.0" y="44.0" font-size="13">6</text>
+<line x1="370.0" y1="202.0" x2="640.0" y2="202.0" stroke="#333" stroke-width="1.5"/>
+<line x1="460.0" y1="310.0" x2="460.0" y2="40.0" stroke="#333" stroke-width="1.5"/>
+<line clip-path="url(#cB)" x1="370.0" y1="310.0" x2="640.0" y2="67.0" stroke="#1a56db" stroke-width="2.5"/>
+<line clip-path="url(#cB)" x1="370.0" y1="-14.0" x2="640.0" y2="229.0" stroke="#c81e1e" stroke-width="2.5"/>
+<circle cx="550.0" cy="148.0" r="5" fill="#111"/>
+<text x="559.0" y="140.0" font-size="15">(3, 2)</text>
+<clipPath id="cC"><rect x="25" y="345" width="310" height="310"/></clipPath>
+<rect x="25" y="345" width="310" height="310" fill="none" stroke="#999"/>
+<text x="38" y="372" font-size="26" font-weight="bold">C</text>
+<line x1="50.0" y1="518.0" x2="50.0" y2="526.0" stroke="#333"/>
+<line x1="80.0" y1="518.0" x2="80.0" y2="526.0" stroke="#333"/>
+<text x="74.0" y="542.0" font-size="13">-2</text>
+<line x1="110.0" y1="518.0" x2="110.0" y2="526.0" stroke="#333"/>
+<line x1="140.0" y1="518.0" x2="140.0" y2="526.0" stroke="#333"/>
+<text x="134.0" y="542.0" font-size="13">0</text>
+<line x1="170.0" y1="518.0" x2="170.0" y2="526.0" stroke="#333"/>
+<line x1="200.0" y1="518.0" x2="200.0" y2="526.0" stroke="#333"/>
+<text x="194.0" y="542.0" font-size="13">2</text>
+<line x1="230.0" y1="518.0" x2="230.0" y2="526.0" stroke="#333"/>
+<line x1="260.0" y1="518.0" x2="260.0" y2="526.0" stroke="#333"/>
+<text x="254.0" y="542.0" font-size="13">4</text>
+<line x1="290.0" y1="518.0" x2="290.0" y2="526.0" stroke="#333"/>
+<line x1="320.0" y1="518.0" x2="320.0" y2="526.0" stroke="#333"/>
+<text x="314.0" y="542.0" font-size="13">6</text>
+<text x="118.0" y="634.0" font-size="13">-4</text>
+<text x="118.0" y="580.0" font-size="13">-2</text>
+<text x="118.0" y="526.0" font-size="13">0</text>
+<text x="118.0" y="472.0" font-size="13">2</text>
+<text x="118.0" y="418.0" font-size="13">4</text>
+<text x="118.0" y="364.0" font-size="13">6</text>
+<line x1="50.0" y1="522.0" x2="320.0" y2="522.0" stroke="#333" stroke-width="1.5"/>
+<line x1="140.0" y1="630.0" x2="140.0" y2="360.0" stroke="#333" stroke-width="1.5"/>
+<line clip-path="url(#cC)" x1="50.0" y1="576.0" x2="320.0" y2="333.0" stroke="#1a56db" stroke-width="2.5"/>
+<line clip-path="url(#cC)" x1="50.0" y1="306.0" x2="320.0" y2="549.0" stroke="#c81e1e" stroke-width="2.5"/>
+<clipPath id="cD"><rect x="345" y="345" width="310" height="310"/></clipPath>
+<rect x="345" y="345" width="310" height="310" fill="none" stroke="#999"/>
+<text x="358" y="372" font-size="26" font-weight="bold">D</text>
+<line x1="370.0" y1="518.0" x2="370.0" y2="526.0" stroke="#333"/>
+<line x1="400.0" y1="518.0" x2="400.0" y2="526.0" stroke="#333"/>
+<text x="394.0" y="542.0" font-size="13">-2</text>
+<line x1="430.0" y1="518.0" x2="430.0" y2="526.0" stroke="#333"/>
+<line x1="460.0" y1="518.0" x2="460.0" y2="526.0" stroke="#333"/>
+<text x="454.0" y="542.0" font-size="13">0</text>
+<line x1="490.0" y1="518.0" x2="490.0" y2="526.0" stroke="#333"/>
+<line x1="520.0" y1="518.0" x2="520.0" y2="526.0" stroke="#333"/>
+<text x="514.0" y="542.0" font-size="13">2</text>
+<line x1="550.0" y1="518.0" x2="550.0" y2="526.0" stroke="#333"/>
+<line x1="580.0" y1="518.0" x2="580.0" y2="526.0" stroke="#333"/>
+<text x="574.0" y="542.0" font-size="13">4</text>
+<line x1="610.0" y1="518.0" x2="610.0" y2="526.0" stroke="#333"/>
+<line x1="640.0" y1="518.0" x2="640.0" y2="526.0" stroke="#333"/>
+<text x="634.0" y="542.0" font-size="13">6</text>
+<text x="438.0" y="634.0" font-size="13">-4</text>
+<text x="438.0" y="580.0" font-size="13">-2</text>
+<text x="438.0" y="526.0" font-size="13">0</text>
+<text x="438.0" y="472.0" font-size="13">2</text>
+<text x="438.0" y="418.0" font-size="13">4</text>
+<text x="438.0" y="364.0" font-size="13">6</text>
+<line x1="370.0" y1="522.0" x2="640.0" y2="522.0" stroke="#333" stroke-width="1.5"/>
+<line x1="460.0" y1="630.0" x2="460.0" y2="360.0" stroke="#333" stroke-width="1.5"/>
+<line clip-path="url(#cD)" x1="370.0" y1="414.0" x2="640.0" y2="657.0" stroke="#1a56db" stroke-width="2.5"/>
+<line clip-path="url(#cD)" x1="370.0" y1="306.0" x2="640.0" y2="549.0" stroke="#c81e1e" stroke-width="2.5"/>
+</svg>

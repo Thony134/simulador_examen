@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Coordenadas en el planisferio">
+<title>Coordenadas en el planisferio</title>
+<rect width="640" height="480" fill="#eef6fb"/>
+<text x="320" y="30" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17365d">Coordenadas en el planisferio</text>
+<polygon points="49.3,141.0 94.4,133.4 118.6,133.4 142.8,137.2 166.9,135.3 183.1,141.0 191.1,148.6 194.3,156.2 215.3,171.3 223.3,178.9 207.2,186.5 200.8,192.2 197.6,199.8 191.1,205.5 189.5,216.8 184.7,209.2 176.6,211.1 168.6,211.1 163.7,216.8 163.7,224.4 168.6,232.0 175.0,226.3 178.2,235.8 186.3,237.7 192.7,249.1 186.3,249.1 179.8,241.5 171.8,237.7 163.7,235.8 155.7,232.0 150.8,228.2 146.0,222.5 142.8,220.6 136.3,211.1 131.5,203.6 123.4,196.0 120.2,178.9 110.6,161.9 78.3,152.4 54.2,152.4" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="195.9,252.8 204.0,243.4 216.9,247.2 236.2,254.7 239.4,266.1 263.6,281.3 257.2,294.5 242.7,315.4 228.2,332.5 220.1,340.0 215.3,351.4 210.4,364.7 205.6,368.5 200.8,353.3 200.8,336.2 207.2,309.7 199.2,294.5 189.5,275.6 192.7,264.2" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="305.5,184.6 305.5,196.0 316.8,196.0 324.8,186.5 339.3,182.7 349.0,190.3 357.1,196.0 365.1,188.4 373.2,178.9 384.4,177.0 384.4,141.0 371.6,133.4 349.0,135.3 337.7,146.7 328.1,154.3 332.9,163.8 323.2,169.4 311.9,175.1 316.8,182.7" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="310.3,199.8 303.9,207.4 294.2,221.2 292.0,237.7 298.7,251.1 307.9,257.8 316.8,256.6 324.2,254.0 329.7,258.0 335.0,258.5 341.6,289.6 339.7,300.2 343.4,308.9 346.6,320.3 350.6,332.1 361.9,330.6 369.9,321.6 377.2,311.4 378.0,300.2 385.2,295.7 385.1,286.0 383.3,279.0 387.0,269.3 397.3,256.6 401.8,246.4 397.3,244.7 389.8,243.7 383.6,236.5 379.6,224.4 374.8,213.6 372.0,207.0 355.4,203.6 337.7,201.9 336.1,195.6 316.8,199.8" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="389.8,289.4 401.0,296.2 398.9,304.0 396.5,312.5 392.8,314.6 390.7,307.8 389.8,298.3" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="384.4,188.4 397.3,209.2 411.8,214.9 427.9,218.7 437.6,228.2 444.1,250.9 448.9,241.5 461.8,224.4 468.2,235.8 477.9,247.2 481.1,254.7 487.6,264.2 482.7,241.5 492.4,245.3 495.6,237.7 503.7,222.5 516.6,207.4 523.0,194.1 529.4,186.5 548.8,171.3 572.9,169.4 582.6,152.4 606.8,141.0 606.8,135.3 545.6,129.6 448.9,127.7 392.5,137.2 384.4,161.9" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="502.1,307.8 503.7,319.2 505.3,330.6 519.8,328.7 529.4,326.8 539.1,332.5 545.6,338.1 553.6,338.1 561.7,336.2 566.5,317.3 566.5,307.8 555.2,302.1 548.8,287.0 548.8,298.3 539.1,294.5 539.1,288.9 532.7,287.0 523.0,292.6 516.6,298.3 508.5,304.0" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="527.8,203.6 539.1,199.8 545.6,196.0 547.2,180.8 545.6,190.3 540.7,196.0 531.1,201.7" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="473.1,254.7 487.6,273.7 503.7,281.3 489.2,279.4 477.9,262.3" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="513.3,232.0 516.6,235.8 519.8,247.2 523.0,252.8 516.6,239.6" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="320" y="466" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#555">Esquema simplificado, sin escala · Norte arriba</text>
+<line x1="30.0" y1="209.2" x2="610.0" y2="209.2" stroke="#c0392b" stroke-dasharray="5 4" stroke-width="1.4"/>
+<line x1="175.0" y1="124.0" x2="175.0" y2="376.0" stroke="#c0392b" stroke-dasharray="5 4" stroke-width="1.4"/>
+<circle cx="175.0" cy="209.2" r="12" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><text x="175.0" y="214.2" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">1</text>
+<text x="30.0" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">180°O</text>
+<text x="78.3" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">150°O</text>
+<text x="126.7" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">120°O</text>
+<text x="175.0" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">90°O</text>
+<text x="223.3" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">60°O</text>
+<text x="271.7" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">30°O</text>
+<text x="320.0" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">0°</text>
+<text x="368.3" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">30°E</text>
+<text x="416.7" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">60°E</text>
+<text x="465.0" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">90°E</text>
+<text x="513.3" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">120°E</text>
+<text x="561.7" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">150°E</text>
+<text x="610.0" y="52" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">180°E</text>
+<text x="24" y="383.8" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">60°S</text>
+<text x="24" y="327.0" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">30°S</text>
+<text x="24" y="270.1" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">0°</text>
+<text x="24" y="213.2" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">30°N</text>
+<text x="24" y="156.4" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#33526b">60°N</text>
+</svg>

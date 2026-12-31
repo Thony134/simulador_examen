@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Mapa esquemático de América del Sur">
+<title>Mapa esquemático de América del Sur</title>
+<rect width="640" height="480" fill="#eef6fb"/>
+<text x="320" y="30" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17365d">Mapa esquemático de América del Sur</text>
+<polygon points="210.3,83.6 224.4,65.1 242.4,54.6 286.3,63.9 308.8,76.7 353.7,91.7 365.0,125.4 398.7,139.9 449.3,171.7 426.8,200.7 418.4,251.7 372.9,276.1 353.7,313.8 322.8,327.1 317.2,350.3 295.8,350.9 280.6,363.0 277.3,386.2 267.7,409.4 260.4,429.7 261.5,443.6 245.2,438.4 232.8,392.0 231.7,339.9 243.5,299.3 250.8,258.7 251.4,231.4 223.3,213.5 212.0,194.9 191.8,154.3 192.4,145.7 201.9,119.6 211.5,102.8" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="286.3" cy="328.3" r="13" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><text x="286.3" y="333.3" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">1</text>
+<text x="320" y="466" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#555">Esquema simplificado, sin escala · Norte arriba</text>
+</svg>

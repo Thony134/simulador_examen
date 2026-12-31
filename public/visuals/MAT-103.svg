@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 340" width="460" height="340" font-family="sans-serif">
+<rect width="460" height="340" fill="white"/>
+
+<polygon points="70,280 390,280 300,60" fill="#eaf2f8" stroke="#1a5276" stroke-width="3"/>
+<line x1="300" y1="60" x2="300" y2="280" stroke="#c0392b" stroke-width="3"/>
+<path d="M 278 280 L 278 258 L 300 258" fill="none" stroke="black" stroke-width="2"/>
+<path d="M 120 280 A 50 50 0 0 0 108 244" fill="none" stroke="black" stroke-width="2"/>
+<text x="128" y="272" font-size="24">θ</text>
+<text x="150" y="150" font-size="26">10</text>
+<text x="312" y="180" font-size="26" fill="#c0392b">h</text>
+</svg>

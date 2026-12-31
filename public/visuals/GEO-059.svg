@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Ríos de México">
+<title>Ríos de México</title>
+<rect width="640" height="480" fill="#eef6fb"/>
+<text x="320" y="30" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17365d">Ríos de México</text>
+<polygon points="88.0,72.7 207.6,86.5 240.2,86.5 301.9,141.6 338.1,125.9 372.6,171.2 407.0,202.7 399.8,240.1 407.0,309.1 428.8,338.7 455.9,350.5 504.9,346.5 530.2,322.9 530.2,291.4 577.4,289.4 573.8,350.5 568.3,399.7 519.4,433.2 497.6,425.3 450.5,395.8 410.6,399.7 356.3,378.1 316.4,360.3 269.3,326.8 260.2,307.1 220.3,255.9 185.9,259.9 164.1,228.3 153.2,181.0 120.6,135.7 89.8,90.4" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="46.3,72.7 88.0,72.7 95.2,121.9 122.4,171.2 164.1,224.4 176.8,261.8 153.2,230.3 113.4,181.0 77.1,118.0 48.1,86.5" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<polyline points="238.4,86.5 274.7,135.7 320.0,125.9 365.3,171.2 407.0,202.7" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="169.6,104.2 158.7,129.8 151.4,149.5" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="254.8,212.6 280.1,204.7 294.6,210.6" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="287.4,252.0 300.1,232.3 305.5,216.5" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="365.3,332.7 345.4,315.0 327.3,313.0 307.3,307.1" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="301.9,307.1 283.8,299.3 262.0,283.5 258.4,269.7" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="392.5,344.6 365.3,352.4 338.1,358.4 316.4,360.3" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="370.8,291.4 383.4,283.5 396.1,275.6" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="417.9,364.3 428.8,352.4 432.4,346.5" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="448.7,376.1 455.9,362.3 457.7,356.4" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="490.4,385.9 484.9,368.2 488.6,350.5" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="512.1,384.0 513.9,364.3 504.9,346.5" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="552.0,364.3 566.5,348.5" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="499.4,415.5 495.8,425.3" fill="none" stroke="#9fc3dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="91.6,62.8 88.0,82.5 84.4,98.3" fill="none" stroke="#1565c0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="466" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#555">Esquema simplificado, sin escala · Norte arriba</text>
+<circle cx="88.0" cy="82.5" r="12" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><text x="88.0" y="87.5" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">1</text>
+</svg>

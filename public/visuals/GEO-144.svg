@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Mapa esquemático de América Central">
+<title>Mapa esquemático de América Central</title>
+<rect width="640" height="480" fill="#eef6fb"/>
+<text x="320" y="30" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17365d">Mapa esquemático de América Central</text>
+<polygon points="81.0,78.8 202.0,104.4 202.0,165.2 242.4,165.2 354.1,194.0 366.6,376.4 475.2,373.2 546.6,402.0 537.3,443.6 459.7,443.6 366.6,408.4 276.5,309.2 220.7,251.6 143.1,235.6 81.0,206.8 81.0,78.8" fill="#dcead2" stroke="#4a6741" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="304.5" cy="264.4" r="13" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><text x="304.5" y="269.4" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">1</text>
+<text x="320" y="466" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#555">Esquema simplificado, sin escala · Norte arriba</text>
+</svg>

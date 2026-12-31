@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ícono Simulador Examen">
+  <rect width="512" height="512" rx="112" fill="#14509E"/>
+  <rect x="128" y="96" width="256" height="320" rx="28" fill="#FFFFFF"/>
+  <rect x="168" y="152" width="176" height="20" rx="10" fill="#C9D7E6"/>
+  <rect x="168" y="196" width="132" height="16" rx="8" fill="#DCEAF8"/>
+  <circle cx="182" cy="258" r="14" fill="#DCEAF8"/>
+  <rect x="212" y="250" width="128" height="16" rx="8" fill="#C9D7E6"/>
+  <circle cx="182" cy="306" r="14" fill="#14509E"/>
+  <rect x="212" y="298" width="128" height="16" rx="8" fill="#14509E"/>
+  <circle cx="182" cy="354" r="14" fill="#DCEAF8"/>
+  <rect x="212" y="346" width="104" height="16" rx="8" fill="#C9D7E6"/>
+  <circle cx="364" cy="356" r="64" fill="#0E3D7A" stroke="#FFFFFF" stroke-width="14"/>
+  <path d="M336 356 L356 376 L396 334" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

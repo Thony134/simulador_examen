@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Esquema original de una célula eucariota con cuatro organelos señalados</title>
+  <desc id="desc">Célula ovalada. El número 1 señala un organelo en forma de frijol con pliegues internos, arriba a la derecha. El 2 señala una esfera grande central con un círculo interior. El 3 señala tubos curvos sin puntos, arriba a la izquierda. El 4 señala membranas plegadas con puntos pequeños sobre su superficie, abajo.</desc>
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <!-- membrana celular -->
+  <ellipse cx="380" cy="300" rx="300" ry="240" fill="#fdf6e3" stroke="#334155" stroke-width="5"/>
+  <ellipse cx="380" cy="300" rx="282" ry="222" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 7"/>
+  <!-- 3: tubos lisos sin puntos, arriba a la izquierda -->
+  <g fill="none" stroke="#0e7490" stroke-width="9" stroke-linecap="round">
+    <path d="M150 190 q60 -45 120 -12 q55 30 105 -6"/>
+    <path d="M155 228 q58 -40 112 -10 q50 28 98 -4"/>
+    <path d="M170 264 q50 -32 100 -8"/>
+  </g>
+  <!-- 4: membranas plegadas con puntos, abajo -->
+  <g fill="none" stroke="#b45309" stroke-width="8" stroke-linecap="round">
+    <path d="M210 448 q80 -38 160 -8 q75 28 150 -6"/>
+    <path d="M225 486 q75 -32 145 -6 q68 24 132 -4"/>
+  </g>
+  <g fill="#7c2d12">
+    <circle cx="250" cy="438" r="6"/><circle cx="300" cy="428" r="6"/><circle cx="352" cy="434" r="6"/>
+    <circle cx="405" cy="442" r="6"/><circle cx="455" cy="438" r="6"/><circle cx="498" cy="428" r="6"/>
+    <circle cx="270" cy="478" r="6"/><circle cx="325" cy="470" r="6"/><circle cx="378" cy="476" r="6"/>
+    <circle cx="430" cy="482" r="6"/><circle cx="478" cy="472" r="6"/>
+  </g>
+  <!-- 2: núcleo central -->
+  <circle cx="395" cy="315" r="88" fill="#ede9fe" stroke="#6d28d9" stroke-width="5"/>
+  <circle cx="395" cy="315" r="34" fill="#c4b5fd" stroke="#6d28d9" stroke-width="3"/>
+  <g stroke="#8b5cf6" stroke-width="3" fill="none" opacity="0.7">
+    <path d="M330 265 q30 22 12 48"/><path d="M455 270 q-26 26 -8 52"/><path d="M350 375 q38 -18 78 -4"/>
+  </g>
+  <!-- 1: organelo en forma de frijol con pliegues, arriba a la derecha -->
+  <g transform="rotate(-24 575 165)">
+    <ellipse cx="575" cy="165" rx="78" ry="42" fill="#fee2e2" stroke="#b91c1c" stroke-width="5"/>
+    <path d="M515 165 q18 -26 36 0 q18 26 36 0 q18 -26 36 0" fill="none" stroke="#b91c1c" stroke-width="4"/>
+  </g>
+  <!-- otros organelos sin señalar -->
+  <g transform="rotate(28 190 360)">
+    <ellipse cx="190" cy="360" rx="52" ry="28" fill="#fee2e2" stroke="#b91c1c" stroke-width="4"/>
+    <path d="M152 360 q14 -18 28 0 q14 18 28 0" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#15803d" stroke-width="7" stroke-linecap="round">
+    <path d="M540 330 q55 -22 100 4"/><path d="M545 362 q50 -18 92 4"/><path d="M555 392 q42 -14 78 2"/>
+  </g>
+  <circle cx="610" cy="455" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="4"/>
+  <circle cx="150" cy="140" r="20" fill="#e0f2fe" stroke="#0369a1" stroke-width="4"/>
+  <!-- líneas guía y números -->
+  <g stroke="#111827" stroke-width="3">
+    <line x1="640" y1="140" x2="716" y2="110"/>
+    <line x1="468" y1="280" x2="716" y2="235"/>
+    <line x1="205" y1="200" x2="70" y2="120"/>
+    <line x1="430" y1="470" x2="716" y2="430"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#111827">
+    <text x="728" y="126">1</text>
+    <text x="728" y="251">2</text>
+    <text x="28" y="128">3</text>
+    <text x="728" y="446">4</text>
+  </g>
+</svg>

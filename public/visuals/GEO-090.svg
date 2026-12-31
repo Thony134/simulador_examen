@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Tabla de climas de práctica">
+<title>Tabla de climas de práctica</title>
+<rect width="640" height="480" fill="#eef6fb"/>
+<text x="320" y="30" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17365d">Tabla de climas (práctica)</text>
+<rect x="30" y="55" width="90" height="34" fill="#33526b"/><text x="75.0" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">Símbolo</text>
+<rect x="120" y="55" width="190" height="34" fill="#33526b"/><text x="215.0" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">Región natural</text>
+<rect x="310" y="55" width="170" height="34" fill="#33526b"/><text x="395.0" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">Actividad</text>
+<rect x="480" y="55" width="130" height="34" fill="#33526b"/><text x="545.0" y="77" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff">Localización</text>
+<rect x="30" y="89" width="90" height="72" fill="#ffe9a8" stroke="#999"/>
+<text x="36" y="109" font-family="sans-serif" font-size="13" fill="#222">Af</text>
+<rect x="120" y="89" width="190" height="72" fill="#ffe9a8" stroke="#999"/>
+<text x="126" y="109" font-family="sans-serif" font-size="13" fill="#222">Selva tropical lluviosa</text>
+<rect x="310" y="89" width="170" height="72" fill="#ffe9a8" stroke="#999"/>
+<text x="316" y="109" font-family="sans-serif" font-size="13" fill="#222">?</text>
+<rect x="480" y="89" width="130" height="72" fill="#ffe9a8" stroke="#999"/>
+<text x="486" y="109" font-family="sans-serif" font-size="13" fill="#222">Cuenca del</text>
+<text x="486" y="125" font-family="sans-serif" font-size="13" fill="#222">Amazonas y del</text>
+<text x="486" y="141" font-family="sans-serif" font-size="13" fill="#222">Congo</text>
+<rect x="30" y="161" width="90" height="72" fill="#ffffff" stroke="#999"/>
+<text x="36" y="181" font-family="sans-serif" font-size="13" fill="#222">Aw</text>
+<rect x="120" y="161" width="190" height="72" fill="#ffffff" stroke="#999"/>
+<text x="126" y="181" font-family="sans-serif" font-size="13" fill="#222">Sabana</text>
+<rect x="310" y="161" width="170" height="72" fill="#ffffff" stroke="#999"/>
+<text x="316" y="181" font-family="sans-serif" font-size="13" fill="#222">Plantaciones</text>
+<text x="316" y="197" font-family="sans-serif" font-size="13" fill="#222">tropicales</text>
+<rect x="480" y="161" width="130" height="72" fill="#ffffff" stroke="#999"/>
+<text x="486" y="181" font-family="sans-serif" font-size="13" fill="#222">Venezuela,</text>
+<text x="486" y="197" font-family="sans-serif" font-size="13" fill="#222">Brasil, centro de</text>
+<text x="486" y="213" font-family="sans-serif" font-size="13" fill="#222">África</text>
+<rect x="30" y="233" width="90" height="72" fill="#ffffff" stroke="#999"/>
+<text x="36" y="253" font-family="sans-serif" font-size="13" fill="#222">BS</text>
+<rect x="120" y="233" width="190" height="72" fill="#ffffff" stroke="#999"/>
+<text x="126" y="253" font-family="sans-serif" font-size="13" fill="#222">Estepa</text>
+<rect x="310" y="233" width="170" height="72" fill="#ffffff" stroke="#999"/>
+<text x="316" y="253" font-family="sans-serif" font-size="13" fill="#222">Ganadería y riego</text>
+<rect x="480" y="233" width="130" height="72" fill="#ffffff" stroke="#999"/>
+<text x="486" y="253" font-family="sans-serif" font-size="13" fill="#222">?</text>
+<rect x="30" y="305" width="90" height="72" fill="#ffffff" stroke="#999"/>
+<text x="36" y="325" font-family="sans-serif" font-size="13" fill="#222">Cs</text>
+<rect x="120" y="305" width="190" height="72" fill="#ffffff" stroke="#999"/>
+<text x="126" y="325" font-family="sans-serif" font-size="13" fill="#222">Matorral mediterráneo</text>
+<rect x="310" y="305" width="170" height="72" fill="#ffffff" stroke="#999"/>
+<text x="316" y="325" font-family="sans-serif" font-size="13" fill="#222">?</text>
+<rect x="480" y="305" width="130" height="72" fill="#ffffff" stroke="#999"/>
+<text x="486" y="325" font-family="sans-serif" font-size="13" fill="#222">Cuenca del</text>
+<text x="486" y="341" font-family="sans-serif" font-size="13" fill="#222">Mediterráneo</text>
+</svg>
