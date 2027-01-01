@@ -34,18 +34,24 @@ function openDb(): Promise<IDBDatabase | null> {
   if (dbPromise) return dbPromise;
 
   dbPromise = new Promise((resolve) => {
+    const timeout = window.setTimeout(() => resolve(null), 2000);
+    const done = (db: IDBDatabase | null) => {
+      window.clearTimeout(timeout);
+      resolve(db);
+    };
     try {
       const request = indexedDB.open(DB_NAME, 1);
+      request.onblocked = () => done(null);
       request.onupgradeneeded = () => {
         const db = request.result;
         if (!db.objectStoreNames.contains(STORE_NAME)) {
           db.createObjectStore(STORE_NAME);
         }
       };
-      request.onsuccess = () => resolve(request.result);
-      request.onerror = () => resolve(null);
+      request.onsuccess = () => done(request.result);
+      request.onerror = () => done(null);
     } catch {
-      resolve(null);
+      done(null);
     }
   });
   return dbPromise;
@@ -84,8 +90,10 @@ async function idbSet<T>(key: string, value: T): Promise<void> {
       const tx = db.transaction(STORE_NAME, 'readwrite');
       const store = tx.objectStore(STORE_NAME);
       store.put(value, key);
-      tx.oncomplete = () => resolve();
-      tx.onerror = () => resolve();
+      const timeout = window.setTimeout(() => resolve(), 2000);
+      tx.oncomplete = () => { window.clearTimeout(timeout); resolve(); };
+      tx.onerror = () => { window.clearTimeout(timeout); resolve(); };
+      tx.onabort = () => { window.clearTimeout(timeout); resolve(); };
     } catch {
       resolve();
     }
@@ -101,8 +109,10 @@ async function idbDelete(key: string): Promise<void> {
     try {
       const tx = db.transaction(STORE_NAME, 'readwrite');
       tx.objectStore(STORE_NAME).delete(key);
-      tx.oncomplete = () => resolve();
-      tx.onerror = () => resolve();
+      const timeout = window.setTimeout(() => resolve(), 2000);
+      tx.oncomplete = () => { window.clearTimeout(timeout); resolve(); };
+      tx.onerror = () => { window.clearTimeout(timeout); resolve(); };
+      tx.onabort = () => { window.clearTimeout(timeout); resolve(); };
     } catch {
       resolve();
     }
