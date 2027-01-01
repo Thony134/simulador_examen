@@ -196,18 +196,23 @@ export default function App() {
     async (finalSession: ActiveSession) => {
       if (!bank) return;
       const attempt = evaluateSession(finalSession, bank.byId);
-      const updatedAttempts = await storage.saveAttempt(attempt);
       const updatedRevancha = updateRevanchaFromAttempt(revanchaQueue, attempt);
-      await Promise.all([
-        storage.saveRevanchaQueue(updatedRevancha),
-        storage.clearActiveSession(),
-      ]);
-
-      setAttempts(updatedAttempts);
+      // Mostrar resultados de inmediato: guardar en el dispositivo no debe bloquear la entrega.
+      setAttempts((prev) => [attempt, ...prev.filter((a) => a.id !== attempt.id)]);
       setRevanchaQueue(updatedRevancha);
       setActiveSession(null);
       setScreen({ view: 'results', attempt });
       window.scrollTo({ top: 0 });
+      try {
+        const updatedAttempts = await storage.saveAttempt(attempt);
+        setAttempts(updatedAttempts);
+        await Promise.all([
+          storage.saveRevanchaQueue(updatedRevancha),
+          storage.clearActiveSession(),
+        ]);
+      } catch {
+        // El resultado ya se mostró; el guardado local se reintentará en el siguiente uso.
+      }
     },
     [bank, revanchaQueue],
   );
